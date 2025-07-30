@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>21. Project</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@100;300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Grid+Double:wght@100..900&family=Bitter:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&family=Lavishly+Yours&family=League+Spartan:wght@100..900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+KR:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+AU+QLD:wght@100..400&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Savate:ital,wght@0,200..900;1,200..900&family=Tulpen+One&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="header-top">
+        <div class="dropdown-wrapper">
+          <button class="dropdown-toggle-btn">
+            <span class="country-label">United Arab Emirates</span>
+            <img src="photos/img1.svg" alt="img1" />
+          </button>
+          <div class="dropdown-content">
+            <a href="#"
+              ><span>Saudi Arabia</span><img src="photos/img2.png" alt="img2"
+            /></a>
+            <a href="#"
+              ><span>Qatar</span><img src="photos/img3.svg" alt="img3"
+            /></a>
+          </div>
+        </div>
+        <div class="top-text">
+          <a href="#">800 SUGAR (78427)</a>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">
+            <img src="photos/img4.png" alt="logo" />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="menu-wrapper">
+              <ul class="navbar-nav">
+                <li class="nav-item d-lg-none menu-toggle-item">
+                  <a
+                    class="nav-link d-flex align-items-center"
+                    href="#"
+                    id="openSubmenu"
+                  >
+                    Menu <i class="fa fa-arrow-right"></i>
+                  </a>
+                </li>
+
+                <li class="nav-item dropdown d-none d-lg-block">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    data-bs-toggle="dropdown"
+                    >Menu</a
+                  >
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Cakes</a></li>
+                    <li><a class="dropdown-item" href="#">Cheesecakes</a></li>
+                    <li><a class="dropdown-item" href="#">Cupcakes, Cookies & Brownies</a></li>
+                    <li><a class="dropdown-item" href="#">Jars & Truffles</a></li>
+                    <li><a class="dropdown-item" href="#">Vegan Desserts</a></li>
+                    <li><a class="dropdown-item" href="#">Ice Cream & Premix</a></li>
+                     <li><a class="dropdown-item" href="#">Sweet Bundles</a></li>
+                  </ul>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="custom.html">Custom Made Cakes</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="creation.html">Cake Creations</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+              </ul>
+
+              <ul
+                class="submenu-mobile d-none d-lg-none flex-column ps-0"
+                id="submenuMobile"
+              >
+                <li class="nav-item">
+                  <a
+                    href="#"
+                    class="nav-link d-flex align-items-center"
+                    id="closeSubmenu"
+                  >
+                    <i class="fa fa-arrow-left me-2"></i> Menu
+                  </a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">Cakes</a></li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Cheesecakes</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Cupcakes, Cookies & Brownies</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Jars & Truffles</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Vegan Desserts</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Ice Cream & Premix</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Sweet Bundles</a>
+                </li>
+              </ul>
+
+              <ul
+                class="navbar-nav nav-icons d-none d-lg-flex align-items-center"
+              >
+                <li class="nav-item dropdown">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    data-bs-toggle="dropdown"
+                    >English</a
+                  >
+                  <ul class="dropdown-menu">
+                    <li>
+                      <a class="dropdown-item active" href="#"
+                        ><i class="fa fa-check"></i> English</a
+                      >
+                    </li>
+                    <li><a class="dropdown-item" href="#">العربية</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link p-0"
+                    ><i class="fa fa-search search-icon"></i
+                  ></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link p-0"><i class="fa-regular fa-user"></i></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link p-0"><i class="fa fa-bag-shopping"></i></a>
+                </li>
+              </ul>
+
+              <div class="mobile-extra d-lg-none">
+                <div class="login-block mb-3">
+                  <a href="#" class="d-flex align-items-center gap-2 text-dark">
+                    <i class="fa-regular fa-user"></i> <span>Log in</span>
+                  </a>
+                </div>
+
+                <div class="language-block">
+                  <div class="dropdown">
+                    <button
+                      class="btn dropdown-toggle p-0 text-dark"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                    >
+                      English
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item active" href="#"
+                          ><i class="fa fa-check me-2"></i> English</a
+                        >
+                      </li>
+                      <li><a class="dropdown-item" href="#">العربية</a></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="social-icons d-flex gap-4">
+                  <a href="#"
+                    ><i class="fab fa-facebook fa-lg text-dark"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="fab fa-instagram fa-lg text-dark"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-icons-mobile d-flex align-items-center d-lg-none">
+            <a class="nav-link p-0"><i class="fa fa-search search-icon"></i></a>
+            <a class="nav-link p-0 user-icon-mobile"
+              ><i class="fa-regular fa-user"></i
+            ></a>
+            <a class="nav-link p-0"><i class="fa fa-bag-shopping"></i></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <form class="search-form" role="search">
+      <input type="text" placeholder="Search" />
+      <i class="fa fa-search"></i>
+      <span class="search-close"><i class="fa fa-xmark"></i></span>
+    </form>
+
+    <main>
+      <section class="gallery">
+        <div
+          id="carouselExampleControlsNoTouching"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleControlsNoTouching"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleControlsNoTouching"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="carousel-content">
+                <div class="product-showcase">
+                  <div class="hands-container">
+                    <img
+                      src="photos/img11.webp"
+                      class="product-image"
+                      alt="img11"
+                    />
+                  </div>
+                  <div class="background-products"></div>
+                </div>
+                <div class="cta-container">
+                  <button class="order-btn">ORDER NOW</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="carousel-content">
+                <div class="product-showcase">
+                  <div class="ice-cream-containers">
+                    <img
+                      src="photos/img12.webp"
+                      class="product-image"
+                      alt="img12"
+                    />
+                  </div>
+                </div>
+                <div class="cta-container1">
+                  <button class="order-btn">ORDER NOW</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleControlsNoTouching"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleControlsNoTouching"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="sellers">
+        <div class="seller-title"><h2>Best Sellers</h2></div>
+
+        <div class="desserts">
+          <div class="cardd">
+            <div class="product-card">
+              <img src="photos/img13.webp" alt="img13" />
+              <a href="">Berry Vanilla Vibe</a>
+              <p class="price">220.00 AED</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="cardd">
+            <div class="product-card">
+              <img src="photos/img14.webp" alt="img14" />
+              <a href="">Fudge Off Brownie</a>
+              <p class="price">20.00 AED</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="cardd">
+            <div class="product-card">
+              <img src="photos/img15.webp" alt="img15" />
+              <a href="">Lil' Cakes Bundle</a>
+              <p class="price">270.00 AED</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="cardd">
+            <div class="product-card">
+              <img src="photos/img16.webp" alt="img16" />
+              <a href="">Lotus Bombs</a>
+              <p class="price">30.00 AED</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+          <div class="cardd">
+            <div class="product-card">
+              <img src="photos/img17.webp" alt="img17" />
+              <a href="">Nostalgic Funfetti</a>
+              <p class="price">205.00 AED</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="cardd">
+            <div class="product-card">
+              <img src="photos/img18.webp" alt="img18" />
+              <a href="">Red V'Oreo</a>
+              <p class="price">18.00 AED</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="top-categories">
+        <div class="topc-title"><h2>Shop our top categories</h2></div>
+
+        <div class="cards1">
+          <div class="cardd1">
+            <div class="card">
+              <img src="photos/img19.webp" alt="img19" />
+              <div class="overlay">CAKES</div>
+            </div>
+          </div>
+
+          <div class="cardd1">
+            <div class="card">
+              <img src="photos/img20.webp" alt="img20" />
+              <div class="overlay">COOKIES & BROWNIES</div>
+            </div>
+          </div>
+
+          <div class="cardd1">
+            <div class="card">
+              <img src="photos/img21.webp" alt="img21" />
+              <div class="overlay">JARS & TRUFFLES</div>
+            </div>
+          </div>
+
+          <div class="cardd1">
+            <div class="card">
+              <img src="photos/img22.webp" alt="img22" />
+              <div class="overlay">VEGAN DESSERTS</div>
+            </div>
+          </div>
+
+          <div class="cardd1">
+            <div class="card">
+              <img src="photos/img23.webp" alt="img23" />
+              <div class="overlay">ICE CREAM</div>
+            </div>
+          </div>
+
+          <div class="cardd1">
+            <div class="card">
+              <img src="photos/img24.webp" alt="img24" />
+              <div class="overlay">SWEET BUNDLES</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ice-cream">
+        <div class="ice-text">
+          <h2><strong>BIGGIE ICE CREAM BUNDLE</strong></h2>
+          <p>
+            Choose from the following flavors available and leave your choice in
+            the notes section at check out: Red Velvet Oreo, White Velvet Party,
+            Lotuslicious, Pistach-yo! and NKD Strawberry! Build your own set:
+            Buy 4 get 1 Free. That's a sweet deal!
+          </p>
+          <button>ADD TO CART</button>
+        </div>
+      </section>
+
+      <section class="yours">
+        <div class="columns">
+          <div class="yours-text">
+            <h2>MAKE IT YOURS</h2>
+            <p>
+              We love what we do and this why we take on a very personal
+              approach to cater to any party you have: Birthdays, Weddings, Baby
+              Showers, Corporate Events…you name it!
+            </p>
+            <button>CREATE YOUR OWN CAKE</button>
+          </div>
+          <div class="picture">
+            <img src="photos/img26.webp" alt="img26" />
+          </div>
+        </div>
+      </section>
+      <section class="testimonial-carousel">
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="testimonial-content">
+                <h3>Review by Cherrymie De Selva</h3>
+                <p>
+                  <em>
+                    "Amazing sweets. We ordered the Red Velvet Oreo Crunch cake
+                    for a party and everyone loved the cake. Great quality. 😘
+                    Online delivery on time. Helpful staff. Good
+                    recommendation."
+                  </em>
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="testimonial-content">
+                <h3>Review by Shadi Kabbesh</h3>
+                <p>
+                  <em>
+                    "Valentine's Day order, fixed and delivered with a sweet
+                    surprise and personal touch from the team. They are as sweet
+                    as their desserts! Thanks, SugarMoo team! Keep doing what
+                    you're doing!"
+                  </em>
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="testimonial-content">
+                <h3>Review by Camilla Iman</h3>
+                <p>
+                  <em>
+                    "My day isn't complete without chocolates. So, when SugarMoo
+                    came into my life, my routine changed. Its special taste
+                    always makes my day! ❤️ Try it to realize it! 😘"
+                  </em>
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="testimonial-content">
+                <h3>Review by Remya Abraham</h3>
+                <p>
+                  <em>
+                    "Ordered a Choco Loco cake for my friend's farewell! Amazing
+                    cake. Everyone couldn’t stop eating. So soft and juicy.
+                    Certainly want to buy again from SugarMoo!"
+                  </em>
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="testimonial-content">
+                <h3>Review by Nathalie Visele</h3>
+                <p>
+                  <em>
+                    "SugarMoo gets it right every time, the desserts are not
+                    only creative but absolutely delicious. I particularly love
+                    the jars, which we order for birthdays in the office. Very
+                    cost effective and everyone can choose the flavor they
+                    want!"
+                  </em>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="3"
+              aria-label="Slide 4"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide-to="4"
+              aria-label="Slide 5"
+            ></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="content">
+          <div class="picture1">
+            <img src="photos/img27.webp" alt="img27" />
+          </div>
+
+          <div class="about-text">
+            <h2>About Us</h2>
+            <p>
+              Established in 2014, we set out with one simple goal: to change
+              the way Dubai experiences desserts. Ten years later, we're still
+              dedicated to creating delicious, innovative treats that make life
+              sweeter. Whether it's our iconic cakes, indulgent ice creams, or
+              exciting new creations, every dessert we make is crafted fresh
+              daily at SugarMoo HQ in Dubai, ready to be delivered straight to
+              your door in under 60 minutes. Our motto, “Desserts Done
+              Different,” reflects our commitment to always offering something
+              new and delightful. 
+            </p>
+            <p>
+              We’ve been lucky enough to grow with Dubai, bringing our signature
+              treats right to your doorstep—whether it’s a late-night craving, a
+              special celebration, or just because. You can also find our
+              dessert labs at Nakheel Mall on the Palm, Gate District 2 in DIFC,
+              and at Sports Society in Mirdif. Thank you for being part of our
+              journey—here’s to many more sweet moments together!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="location">
+        <div class="container">
+          <div class="location-content">
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.4230104963667!2d55.22943207527126!3d25.113019777760742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f6b7d983cf1ab%3A0x643e37fe11276c66!2sSugarMoo%20Desserts!5e0!3m2!1sen!2sae!4v1656763194720!5m2!1sen!2sae"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="address-list">
+              <h2>LOCATE US</h2>
+
+              <p>
+                SugarMoo Desserts LLC Al Quoz Industrial Area 4, DIB<br />
+                Warehouse #4, 318 Road, Al Asayel Street<br />
+                Dubai, UAE
+              </p>
+
+              <p>
+                SugarMoo Dessert Lab<br />
+                Dubai International Financial Center (DIFC)<br />
+                Gate District Building, Level 2, Unit 11<br />
+                Dubai, UAE
+              </p>
+
+              <p>
+                Depachika Food Hall<br />
+                Nakheel Mall<br />
+                The Palm Jumeirah<br />
+                Dubai, UAE
+              </p>
+
+              <p class="pl">
+                SugarMoo Dessert Lab<br />
+                Sports Society Mall, Ground Floor (next to the Ice Rink)<br />
+                Mirdif, Dubai, UAE
+              </p>
+
+              <p>
+                SugarMoo Dessert Lab<br />
+                Town Centre, Jumeirah, First Floor<br />
+                Dubai, UAE
+              </p>
+
+              <div class="contact-links">
+                <a href="mailto:info@sugarmoo.com">info@sugarmoo.com</a>
+                &nbsp;&nbsp;|&nbsp;&nbsp;
+                <a href="tel:+97143997371">+(971)4 399-7371</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="chat">
+        <i class="fa-solid fa-comment"></i>
+        <div class="chat1"><p>Chat with us</p></div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-text">
+        <h2>Sign up for exclusive discounts and new menu launches</h2>
+      </div>
+
+      <div class="email">
+        <form class="email-form">
+          <input type="email" placeholder="Email" required />
+          <button type="submit">
+            <span>&rarr;</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="columns">
+        <div class="column1">
+          <p class="el1">Desserts Done Different</p>
+          <p class="el2">Dubai daily deliveries from 7am till 10pm</p>
+          <p class="el3">
+            Sharjah and Abu Dhabi deliveries on Sunday, Wednesday and Friday
+            from 11am till 4pm with minimum order of AED350
+          </p>
+        </div>
+
+        <div class="column2">
+          <ul>
+            <li><a href="#">TERMS & CONDITIONS </a></li>
+            <li><a href="#">PRIVACY POLICY</a></li>
+            <li><a href="#">NUTRITION FACTS SYGARMOO</a></li>
+            <li><a href="#">NUTRITION FACTS & OTHERDESSERTS</a></li>
+            <li><a href="#">EXCHANGE & REFUND POLICY</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="column3">
+          <img src="photos/img5.png" alt="img5" />
+        </div>
+      </div>
+
+      <div class="footer-end">
+        <p>
+          © 2025, <a href="">Sugarmoo</a>, All Rights Reserved <br />
+          <a href=""> Designed & Developed by Mr.Highline</a>
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      const dropdownBtn = document.querySelector(".dropdown-toggle-btn");
+      const dropdownWrapper = document.querySelector(".dropdown-wrapper");
+
+      if (dropdownBtn && dropdownWrapper) {
+        dropdownBtn.addEventListener("click", () => {
+          dropdownWrapper.classList.toggle("active");
+          dropdownBtn.classList.toggle("open");
+        });
+
+        document.addEventListener("click", (e) => {
+          if (!dropdownWrapper.contains(e.target)) {
+            dropdownWrapper.classList.remove("active");
+            dropdownBtn.classList.remove("open");
+          }
+        });
+      }
+
+      const searchIcon = document.querySelectorAll(".search-icon");
+      const searchForm = document.querySelector(".search-form");
+      const closeSearch = document.querySelector(".search-close");
+
+      if (searchIcon && searchForm && closeSearch) {
+        searchIcon.forEach((icon) =>
+          icon.addEventListener("click", () => {
+            searchForm.classList.add("open");
+          })
+        );
+
+        closeSearch.addEventListener("click", () => {
+          searchForm.classList.remove("open");
+        });
+      }
+
+      window.addEventListener("scroll", function () {
+        if (header) {
+          if (window.scrollY > 50) {
+            header.classList.add("sticky");
+          } else {
+            header.classList.remove("sticky");
+          }
+        }
+      });
+
+      const openSubmenuBtn = document.getElementById("openSubmenu");
+      const closeSubmenuBtn = document.getElementById("closeSubmenu");
+      const submenu = document.getElementById("submenuMobile");
+      const mainMenu = document.querySelector(".navbar-nav.mb-2");
+
+      if (openSubmenuBtn && submenu && mainMenu) {
+        openSubmenuBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          submenu.classList.add("active");
+          mainMenu.classList.add("d-none");
+        });
+      }
+
+      if (closeSubmenuBtn && submenu && mainMenu) {
+        closeSubmenuBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          submenu.classList.remove("active");
+          mainMenu.classList.remove("d-none");
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const footer = document.querySelector("footer");
+
+        if (footer) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  footer.classList.add("visible");
+                }
+              });
+            },
+            {
+              threshold: 0.1,
+            }
+          );
+
+          observer.observe(footer);
+        }
+
+        const carousel = document.querySelector(
+          "#carouselExampleControlsNoTouching"
+        );
+        if (carousel && typeof bootstrap !== "undefined") {
+          new bootstrap.Carousel(carousel, {
+            interval: 5000,
+            touch: false,
+            wrap: true,
+          });
+        }
+
+        const animatedItems = document.querySelectorAll(
+          ".footer-text, .column1, .column2, .column3, .footer-end"
+        );
+
+        if (animatedItems.length > 0) {
+          const observer = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("animate-up");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            {
+              threshold: 0.1,
+            }
+          );
+
+          animatedItems.forEach((el) => observer.observe(el));
+        }
+      });
+
+      const header = document.querySelector("header");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 100) {
+          header.classList.add("sticky");
+          document.body.classList.add("sticky-padding");
+        } else {
+          header.classList.remove("sticky");
+          document.body.classList.remove("sticky-padding");
+        }
+      });
+    </script>
+  </body>
+</html>
