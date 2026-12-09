@@ -74,7 +74,9 @@ body {
     color: black;
     padding: 5px 8px;
     border-radius: 5px;
-    transition: transform 0.3s ease, background-color 0.3s ease;
+    transition:
+      transform 0.3s ease,
+      background-color 0.3s ease;
     box-shadow: rgba(0, 0, 0, 0.1) 0px 2px;
   }
 
@@ -103,28 +105,13 @@ header {
   z-index: 1000;
   width: 100%;
   background-color: transparent;
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
 
   .header-top {
     transition: all 0.3s ease;
   }
-
-  // &.sticky {
-  //   position: fixed;
-  //   top: 0;
-  //   left: 0;
-  //   right: 0;
-  //   z-index: 9999;
-  //   background-color: white;
-  //   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
-
-  //   .header-top {
-  //     opacity: 0;
-  //     visibility: hidden;
-  //     height: 0;
-  //     overflow: hidden;
-  //   }
-  // }
 }
 
 @keyframes slideDown {
@@ -690,7 +677,9 @@ footer {
   .footer-end {
     opacity: 0;
     transform: translateY(40px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
+    transition:
+      opacity 0.8s ease,
+      transform 0.8s ease;
     will-change: opacity, transform;
   }
 
@@ -868,7 +857,9 @@ footer {
         font-size: 18px;
         padding: 0.5rem 0;
         color: #333;
-        transition: background-color 0.3s ease, color 0.3s ease;
+        transition:
+          background-color 0.3s ease,
+          color 0.3s ease;
 
         &:hover {
           background-color: rgba(219, 217, 217, 0.452);
@@ -901,6 +892,7 @@ footer {
 
     .submenu-mobile {
       width: 100%;
+      z-index: 2;
       max-width: 100%;
       display: none;
       flex-direction: column;
@@ -1405,7 +1397,9 @@ footer {
         font-size: 18px;
         padding: 0.5rem 0;
         color: #333;
-        transition: background-color 0.3s ease, color 0.3s ease;
+        transition:
+          background-color 0.3s ease,
+          color 0.3s ease;
 
         &:hover {
           background-color: rgba(219, 217, 217, 0.452);
@@ -1438,6 +1432,7 @@ footer {
 
     .submenu-mobile {
       width: 100%;
+      z-index: 2;
       display: none;
       flex-direction: column;
       font-family: $font-secondary;
@@ -2603,7 +2598,6 @@ footer {
   backface-visibility: hidden;
   perspective: 1000px;
 
-
   h2 {
     font-size: 48px;
     font-family: "Comfortaa", sans-serif;
@@ -3137,7 +3131,9 @@ footer {
       border-radius: 8px;
       border: 1.5px solid #7e3f4e;
       cursor: pointer;
-      transition: transform 0.25s ease, background-color 0.25s ease;
+      transition:
+        transform 0.25s ease,
+        background-color 0.25s ease;
       font-family: "Comfortaa", sans-serif;
 
       &:hover {

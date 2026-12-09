@@ -39,13 +39,13 @@ body {
   scrollbar-gutter: stable;
 }
 
-body {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
 body::-webkit-scrollbar {
   width: 0px;
   background: transparent;
+}
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .chat {
@@ -65,7 +65,9 @@ body::-webkit-scrollbar {
   color: black;
   padding: 5px 8px;
   border-radius: 5px;
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 2px;
 }
 .chat p {
@@ -88,7 +90,9 @@ header {
   z-index: 1000;
   width: 100%;
   background-color: transparent;
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 header .header-top {
   transition: all 0.3s ease;
@@ -259,10 +263,12 @@ header .header-top {
 .navbar .nav-link.dropdown-toggle {
   white-space: nowrap;
 }
-.navbar .nav-link.dropdown-toggle:hover, .navbar .nav-link.dropdown-toggle.show {
+.navbar .nav-link.dropdown-toggle:hover,
+.navbar .nav-link.dropdown-toggle.show {
   text-decoration: underline;
 }
-.navbar .nav-link.dropdown-toggle:focus, .navbar .nav-link.dropdown-toggle:active {
+.navbar .nav-link.dropdown-toggle:focus,
+.navbar .nav-link.dropdown-toggle:active {
   background-color: transparent !important;
   color: #444 !important;
 }
@@ -283,7 +289,9 @@ header .header-top {
   color: #444;
   font-size: 10px;
 }
-.navbar .dropdown-menu .dropdown-item.active, .navbar .dropdown-menu .dropdown-item:focus, .navbar .dropdown-menu .dropdown-item:hover {
+.navbar .dropdown-menu .dropdown-item.active,
+.navbar .dropdown-menu .dropdown-item:focus,
+.navbar .dropdown-menu .dropdown-item:hover {
   background-color: #f5f5f5;
 }
 .navbar .nav-link {
@@ -453,7 +461,7 @@ footer .email .email-form {
 footer .email .email-form:focus-within {
   box-shadow: inset 0 0 0 2px white;
 }
-footer .email .email-form input[type=email] {
+footer .email .email-form input[type="email"] {
   padding: 14px 20px;
   flex: 1;
   border: none;
@@ -461,11 +469,11 @@ footer .email .email-form input[type=email] {
   background-color: transparent;
   color: white;
 }
-footer .email .email-form input[type=email]::placeholder {
+footer .email .email-form input[type="email"]::placeholder {
   color: white;
   opacity: 0.6;
 }
-footer .email .email-form input[type=email]:focus {
+footer .email .email-form input[type="email"]:focus {
   outline: none;
 }
 footer .email .email-form button {
@@ -573,7 +581,9 @@ footer .column3,
 footer .footer-end {
   opacity: 0;
   transform: translateY(40px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
   will-change: opacity, transform;
 }
 footer .animate-up {
@@ -729,7 +739,9 @@ footer .animate-up {
     font-size: 18px;
     padding: 0.5rem 0;
     color: #333;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
   }
   .navbar .navbar-nav .nav-item .nav-link:hover {
     background-color: rgba(219, 217, 217, 0.452);
@@ -755,6 +767,7 @@ footer .animate-up {
   }
   .navbar .submenu-mobile {
     width: 100%;
+    z-index: 2;
     max-width: 100%;
     display: none;
     flex-direction: column;
@@ -848,7 +861,12 @@ footer .animate-up {
   .navbar .mobile-extra .language-block .dropdown-menu {
     font-size: 14px;
   }
-  .navbar .mobile-extra .language-block .dropdown-menu .dropdown-item i.fa-check {
+  .navbar
+    .mobile-extra
+    .language-block
+    .dropdown-menu
+    .dropdown-item
+    i.fa-check {
     font-size: 10px;
   }
   .navbar .mobile-extra .social-icons {
@@ -966,7 +984,7 @@ footer .animate-up {
     width: 100%;
     border-radius: 7px;
   }
-  footer .email .email-form input[type=email] {
+  footer .email .email-form input[type="email"] {
     padding: 12px 16px;
     font-size: 15px;
   }
@@ -1175,7 +1193,9 @@ footer .animate-up {
     font-size: 18px;
     padding: 0.5rem 0;
     color: #333;
-    transition: background-color 0.3s ease, color 0.3s ease;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
   }
   .navbar .navbar-nav .nav-item .nav-link:hover {
     background-color: rgba(219, 217, 217, 0.452);
@@ -1201,6 +1221,7 @@ footer .animate-up {
   }
   .navbar .submenu-mobile {
     width: 100%;
+    z-index: 2;
     display: none;
     flex-direction: column;
     font-family: "Comfortaa", sans-serif;
@@ -1292,7 +1313,12 @@ footer .animate-up {
   .navbar .mobile-extra .language-block .dropdown-menu {
     font-size: 14px;
   }
-  .navbar .mobile-extra .language-block .dropdown-menu .dropdown-item i.fa-check {
+  .navbar
+    .mobile-extra
+    .language-block
+    .dropdown-menu
+    .dropdown-item
+    i.fa-check {
     font-size: 10px;
   }
   .navbar .mobile-extra .social-icons {
@@ -1404,7 +1430,7 @@ footer .animate-up {
   footer .email .email-form {
     max-width: 340px;
   }
-  footer .email .email-form input[type=email] {
+  footer .email .email-form input[type="email"] {
     padding: 12px 18px;
     font-size: 15px;
   }
@@ -1609,10 +1635,12 @@ footer .animate-up {
   .navbar .nav-link.dropdown-toggle {
     white-space: nowrap;
   }
-  .navbar .nav-link.dropdown-toggle:hover, .navbar .nav-link.dropdown-toggle.show {
+  .navbar .nav-link.dropdown-toggle:hover,
+  .navbar .nav-link.dropdown-toggle.show {
     text-decoration: underline;
   }
-  .navbar .nav-link.dropdown-toggle:focus, .navbar .nav-link.dropdown-toggle:active {
+  .navbar .nav-link.dropdown-toggle:focus,
+  .navbar .nav-link.dropdown-toggle:active {
     background-color: transparent !important;
     color: #444 !important;
   }
@@ -1633,7 +1661,9 @@ footer .animate-up {
     color: #444;
     font-size: 10px;
   }
-  .navbar .dropdown-menu .dropdown-item.active, .navbar .dropdown-menu .dropdown-item:focus, .navbar .dropdown-menu .dropdown-item:hover {
+  .navbar .dropdown-menu .dropdown-item.active,
+  .navbar .dropdown-menu .dropdown-item:focus,
+  .navbar .dropdown-menu .dropdown-item:hover {
     background-color: #f5f5f5;
   }
   .navbar .nav-link {
@@ -1715,7 +1745,7 @@ footer .animate-up {
   footer .email .email-form {
     max-width: 400px;
   }
-  footer .email .email-form input[type=email] {
+  footer .email .email-form input[type="email"] {
     padding: 15px 22px;
     font-size: 16px;
   }
@@ -1853,10 +1883,12 @@ footer .animate-up {
     align-items: center;
     gap: 4px;
   }
-  .navbar .nav-link.dropdown-toggle:hover, .navbar .nav-link.dropdown-toggle.show {
+  .navbar .nav-link.dropdown-toggle:hover,
+  .navbar .nav-link.dropdown-toggle.show {
     text-decoration: underline;
   }
-  .navbar .nav-link.dropdown-toggle:focus, .navbar .nav-link.dropdown-toggle:active {
+  .navbar .nav-link.dropdown-toggle:focus,
+  .navbar .nav-link.dropdown-toggle:active {
     background-color: transparent !important;
     color: #444 !important;
     box-shadow: none !important;
@@ -1884,7 +1916,9 @@ footer .animate-up {
     color: #444;
     font-size: 10px;
   }
-  .navbar .dropdown-menu .dropdown-item.active, .navbar .dropdown-menu .dropdown-item:focus, .navbar .dropdown-menu .dropdown-item:hover {
+  .navbar .dropdown-menu .dropdown-item.active,
+  .navbar .dropdown-menu .dropdown-item:focus,
+  .navbar .dropdown-menu .dropdown-item:hover {
     background-color: #f5f5f5;
   }
   .search-form {
@@ -1965,7 +1999,7 @@ footer .animate-up {
   footer .email .email-form {
     max-width: 370px;
   }
-  footer .email .email-form input[type=email] {
+  footer .email .email-form input[type="email"] {
     padding: 14px 20px;
     font-size: 16px;
   }
@@ -2267,26 +2301,26 @@ footer .animate-up {
   box-shadow: none;
   outline: none;
 }
-.custom-form form.cake-form .row input[type=email],
-.custom-form form.cake-form .row select[name=event] {
+.custom-form form.cake-form .row input[type="email"],
+.custom-form form.cake-form .row select[name="event"] {
   flex: 1 1 100%;
 }
-.custom-form form.cake-form .row textarea[name=allergies],
-.custom-form form.cake-form .row textarea[name=cake_message] {
+.custom-form form.cake-form .row textarea[name="allergies"],
+.custom-form form.cake-form .row textarea[name="cake_message"] {
   flex: 1 1 calc(50% - 10px);
 }
-.custom-form form.cake-form .row textarea[name=instructions] {
+.custom-form form.cake-form .row textarea[name="instructions"] {
   flex: 1 1 calc(50% - 10px);
 }
 .custom-form form.cake-form .row .spacer {
   flex: 1 1 calc(50% - 10px);
 }
-.custom-form form.cake-form .row input[type=date],
-.custom-form form.cake-form .row input[name=people] {
+.custom-form form.cake-form .row input[type="date"],
+.custom-form form.cake-form .row input[name="people"] {
   flex: 1 1 calc(50% - 10px);
 }
-.custom-form form.cake-form .row select[name=flavors],
-.custom-form form.cake-form .row select[name=cake_size] {
+.custom-form form.cake-form .row select[name="flavors"],
+.custom-form form.cake-form .row select[name="cake_size"] {
   flex: 1 1 calc(50% - 10px);
 }
 .custom-form form.cake-form .row label {
@@ -2306,7 +2340,7 @@ footer .animate-up {
   cursor: pointer;
   transition: border-color 0.2s ease;
 }
-.custom-form form.cake-form .row label input[type=file] {
+.custom-form form.cake-form .row label input[type="file"] {
   display: none;
 }
 .custom-form form.cake-form .row label:hover {
@@ -2509,7 +2543,12 @@ footer .animate-up {
   border-radius: 5px;
   transition: background-color 0.3s ease;
 }
-.gallery .carousel .carousel-inner .carousel-item .cta-container .order-btn:hover {
+.gallery
+  .carousel
+  .carousel-inner
+  .carousel-item
+  .cta-container
+  .order-btn:hover {
   transform: scale(1.02);
 }
 .gallery .carousel .carousel-inner .carousel-item .cta-container1 {
@@ -2530,7 +2569,12 @@ footer .animate-up {
   border-radius: 5px;
   transition: background-color 0.3s ease;
 }
-.gallery .carousel .carousel-inner .carousel-item .cta-container1 .order-btn:hover {
+.gallery
+  .carousel
+  .carousel-inner
+  .carousel-item
+  .cta-container1
+  .order-btn:hover {
   transform: scale(1.02);
 }
 .gallery .carousel .carousel-indicators {
@@ -2621,7 +2665,9 @@ footer .animate-up {
   border-radius: 8px;
   border: 1.5px solid #7e3f4e;
   cursor: pointer;
-  transition: transform 0.25s ease, background-color 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease;
   font-family: "Comfortaa", sans-serif;
 }
 .sellers .product-card .add-to-cart:hover {
@@ -3394,8 +3440,18 @@ footer .animate-up {
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
-.gallery .carousel .carousel-inner .carousel-item .cta-container .order-btn:hover,
-.gallery .carousel .carousel-inner .carousel-item .cta-container1 .order-btn:hover {
+.gallery
+  .carousel
+  .carousel-inner
+  .carousel-item
+  .cta-container
+  .order-btn:hover,
+.gallery
+  .carousel
+  .carousel-inner
+  .carousel-item
+  .cta-container1
+  .order-btn:hover {
   transform: scale(1.02);
 }
 .gallery .carousel .carousel-indicators {
@@ -3675,7 +3731,9 @@ footer .animate-up {
   min-width: 0;
   outline: none;
 }
-.contact1 form .row:first-of-type input, .contact1 form .row:nth-of-type(3) select, .contact1 form .row:nth-of-type(3) input {
+.contact1 form .row:first-of-type input,
+.contact1 form .row:nth-of-type(3) select,
+.contact1 form .row:nth-of-type(3) input {
   flex: 1 1 48%;
 }
 .contact1 form .row textarea {
@@ -3689,7 +3747,7 @@ footer .animate-up {
   color: #444;
   font-family: "Quicksand", sans-serif;
 }
-.contact1 form .checkbox-row input[type=checkbox] {
+.contact1 form .checkbox-row input[type="checkbox"] {
   margin-right: 10px;
   transform: scale(1.2);
 }
@@ -3810,10 +3868,12 @@ footer .animate-up {
   .contact1 form .row:first-of-type input {
     flex: 1 1 48%;
   }
-  .contact1 form .row:nth-of-type(3) select, .contact1 form .row:nth-of-type(3) input {
+  .contact1 form .row:nth-of-type(3) select,
+  .contact1 form .row:nth-of-type(3) input {
     flex: 1 1 48%;
   }
-  .contact1 form .row:nth-of-type(2) input, .contact1 form .row:nth-of-type(4) textarea {
+  .contact1 form .row:nth-of-type(2) input,
+  .contact1 form .row:nth-of-type(4) textarea {
     flex: 1 1 100%;
   }
   .contact1 form .row textarea {
@@ -3867,7 +3927,8 @@ footer .animate-up {
   .contact1 form .row:nth-of-type(2) input {
     flex: 1 1 100%;
   }
-  .contact1 form .row:nth-of-type(3) select, .contact1 form .row:nth-of-type(3) input {
+  .contact1 form .row:nth-of-type(3) select,
+  .contact1 form .row:nth-of-type(3) input {
     flex: 1 1 48%;
   }
   .contact1 form .row:nth-of-type(4) textarea {
@@ -4122,5 +4183,3 @@ footer .animate-up {
     color: #333;
   }
 }
-
-/*# sourceMappingURL=style.css.map */
